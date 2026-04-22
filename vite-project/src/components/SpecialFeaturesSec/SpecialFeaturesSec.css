@@ -1,0 +1,27 @@
+.FeatureSec{
+    background-color: var(--accordionButtonBackground);
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 14px;
+    padding: 0 80px;
+}
+.cardsContainer{
+    display: flex;
+        flex-wrap: wrap;
+    justify-content: center;
+    align-items: stretch;
+    gap: 40px;
+}
+@media screen and (max-width :992px) {
+    .cardsContainer{
+            padding-top: 16px;
+        flex-direction: column;
+        align-items: center;
+    }
+    .secDesc{
+    max-width: 358px;
+height: 197px;
+gap: 16px;
+}}

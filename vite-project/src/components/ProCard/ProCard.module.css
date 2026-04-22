@@ -1,0 +1,96 @@
+.proCards{
+    border-radius: 10px;
+    border: 2px solid var(--mainTextsColor);
+    padding: clamp(16px, 4vw, 40px);
+    gap: 30px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    box-shadow: 4px 4px 0 var(--BoxShadowBlack);
+    background-color:var(--divesBackground);
+    width: 100%;
+}
+
+.title{
+    font-family: "Raleway" ,sans-serif;
+    font-weight: 700;
+    font-size: 34px;
+    line-height: 130%;
+    text-align: center;
+    color: var(--maintTitelsColor);
+    padding-bottom: 24px;
+    padding-top: 24px ;
+}
+
+.progressContainer{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 10px;
+    padding-bottom: 40px;
+    flex-wrap: wrap; 
+}
+
+.start{
+    display: flex;
+    justify-content:center;
+    align-items: center;
+    gap: 0;
+}
+
+.circle{
+    width: 20px; 
+    height: 20px;
+    background-color: var(--divesBackground);
+    border: 2px solid var(--mainTextsColor);
+    border-radius: 50%;
+}
+
+.orangeBack{
+    width: clamp(40px, 10vw, 75px);
+    height: 12px;
+    background-color: var(--progressBackground);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.line{
+    width: 100%;
+    height: 2px;
+    background-color: black;
+}
+
+.progDesc{
+    max-width: 100%;
+    height: auto;
+    font-family: "Outfit" ,sans-serif;
+    font-weight: 500;
+    font-size: 16px;
+    line-height: 150%;
+    text-align: center;
+    padding-bottom: 20px;
+}
+
+.btncontent{
+    width: 100%;
+    max-width: 300px;
+    height: 63px;
+    padding: 18px 0;
+    color: var(--textsColor);
+    font-family: "Outfit" ,sans-serif;
+    font-weight: 500;
+    font-size: 18px;
+    line-height: 150%;
+    box-shadow: 2px 2px 0 var(--BoxShadowBlack);
+    background-color: var(--logoBackground);
+    border-radius: 8px;
+}
+
+@media screen and (max-width: 992px) {
+    .proCards{
+        max-width: 100%;
+        padding: 20px;
+    }
+}

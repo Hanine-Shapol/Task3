@@ -1,0 +1,29 @@
+.page {
+  width: 100%;
+  padding: 60px 80px;
+  background-color: var(--backgroundColor);
+}
+.container {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 20px;
+  justify-content: flex-start;
+}
+.cardWrapper {
+  flex: 1 1 100%;
+  display: flex;
+  justify-content: center;
+}
+
+@media (min-width: 992px) {
+  .page{
+    padding: 0 16px;
+  }
+  .cardWrapper {
+    flex: 1 1 calc(50% - 10px);
+  }
+}
+.cardInner {
+  width: 100%;
+  max-width: 620px;
+}

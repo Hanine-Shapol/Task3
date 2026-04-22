@@ -1,0 +1,56 @@
+.CardCom{
+    max-width: 30% ;
+    width:400px;
+    height: auto;
+gap: 16px;
+border: 2px solid var(--mainTextsColor);
+border-radius: 10px;
+border-width: 2px;
+padding-top: 32px;
+padding-right: 40px;
+padding-bottom: 40px;
+padding-left: 40px;
+box-shadow: 4px 4px 0 var(--BoxShadowBlack);
+position: relative;
+background-color: var(--divesBackground);
+}
+
+.CardTitle{
+    font-family: "Raleway" ,sans-serif;
+font-weight: 700;
+font-size: 28px;
+line-height: 130%;
+color: var(--maintTitelsColor);
+}
+.CardDesc{
+    font-family: "Outfit" ,sans-serif;
+color: var(--cardDesc);
+    font-weight: 500;
+font-size: 20px;
+line-height: 150%;
+}
+
+.badge {
+  position: absolute;
+  top: -30px;
+  left: 20px;  
+
+  width: 60px;
+  height: 60px;
+  background-color: var(--logoBackground) ;
+  border: 2px solid var(--mainTextsColor);
+  border-radius: 10px;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  box-shadow: 2px 2px 0 var(--BoxShadowBlack);
+
+}
+@media screen and (max-width: 992px) {
+    .CardCom{
+        width: 100%;
+        max-width: 358px;
+    }
+}

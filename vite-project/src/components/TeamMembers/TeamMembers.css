@@ -1,0 +1,14 @@
+.TeamMembers{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 40px;
+    flex-wrap: wrap;
+    background-color: var(--backgroundColor);
+}
+@media screen and (max-width: 992px) {
+    .TeamMembers{
+        flex-direction: column;
+        padding: 40px 16px;
+    }
+}

@@ -1,0 +1,83 @@
+.HeaderSec{
+    padding: 100px 80px;
+    background-color: var(--backgroundColor);
+    .HeaderContent{
+        position: relative;
+        padding: 100px 80px;
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        gap: 50px;
+        border-radius: 10px;
+        border: 2px solid var(--BoxShadowBlack);
+        background-color: var(--divesBackground);
+        .hedlogo{
+            width: 137px;
+            height: 137px;
+            position: absolute;
+            top: 0;
+            left: 0;
+        }
+        .Titles{
+            max-width: 535px;
+            width: 100%;
+            min-height: 148px;
+            display: flex;
+            flex-direction: column;
+            justify-content: flex-start;
+            align-items: flex-start;
+            gap: 10px;
+        }
+        .subtitle{
+            padding: 10px 20px;
+            font-family: "Outfit" ,sans-serif;
+            font-weight: 500;
+            font-size: 16px;
+            color: var(--textsColor);
+            line-height: 150%;
+            text-align: center;
+            border: 2px solid var(--mainTextsColor);
+            border-radius: 6px;
+            
+
+        }
+        .mainTitle{
+            max-width: 535px;
+            width: 100%;
+            font-family: "Raleway" ,sans-serif;
+            font-weight: 700;
+            font-size: 38px;
+            line-height: 130%;
+        }
+        .hedSec{
+            max-width: 535px;
+            font-family: "Outfit" ,sans-serif;
+            font-weight: 500;
+            font-size: 16px;
+            line-height: 150%;
+            color: var(--textsColor);
+        }
+    }
+}
+@media screen and (max-width:992px) {
+    .HeaderSec{
+    padding: 40px 16px;
+    padding-bottom: 80px;
+    .HeaderContent{
+        flex-direction: column;
+        justify-content: center;
+            .Titles{
+                justify-content:center;
+                align-items: center;
+            .subtitle{
+                font-size: 16px;
+                text-align: center;
+            }
+            .mainTitle{
+                text-align: center;
+                font-size: 28px;
+            }
+}
+    }
+}
+}

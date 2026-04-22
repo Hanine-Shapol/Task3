@@ -1,0 +1,81 @@
+.TeacherCard{
+    max-width: 500px;
+    width: 40%;
+    min-height: 440px;
+    border-radius: 10px;
+    border: 2px solid var(--BoxShadowBlack);
+    padding: 30px;
+    box-shadow: 4px 4px 0 var(--BoxShadowBlack);
+    background-color: var(--divesBackground);
+    .TeacherCardHed{
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        .name{
+            font-family: "Raleway" ,sans-serif;
+            font-weight: 800;
+            font-size: 24px;
+            padding-right: 60px;
+            line-height: 150%;
+        }
+        .img{
+            width: 80px;
+            height: 80px;
+            border: none;
+        }
+        .iconDev{
+            width: 48px;
+            height: 48px;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            border-radius: 6px;
+            border: 2px solid var(--BoxShadowBlack);
+            gap: 10px;
+            padding: 14px;
+            background-color: var(--backgroundColor);
+        }
+    }
+        .descDev{
+            max-width: 540px;
+            min-height: 220px;
+            margin-top: 24px;
+            border-radius: 10px;
+            border: 2px solid var(--BoxShadowBlack);
+            gap: 16px;
+            padding: 24px;
+            background-color: var(--backgroundColor);
+            .qualification{
+                padding-bottom: 16px;
+                font-family: "Outfit" ,sans-serif;
+                font-weight: 600;
+                font-size: 20px;
+                line-height: 150%;
+                color:var(--textsColor)
+            }
+            .desication{
+                font-family: "Outfit" ,sans-serif;
+                font-weight: 500;
+                font-size: 16px;
+                line-height: 150%;
+                color:var(--textsColor)
+            }
+        }
+}
+@media screen and (max-width: 992px) {
+    .TeacherCard{
+            width: 100%;
+            padding: 20px;
+            .TeacherCardHed{
+                padding: 20px;
+        .name{
+            font-size: 20px;
+            padding-right:0;
+        }
+        .img{
+            width:60px ;
+            height: 60px;
+        }
+    }
+}
+}

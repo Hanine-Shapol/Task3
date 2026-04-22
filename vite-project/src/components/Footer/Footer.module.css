@@ -1,0 +1,143 @@
+.FooterSec{
+    padding:0 60px ;
+        padding-top: 150px;
+    padding-bottom:40px;
+    background-color: var(--backgroundColor);
+}
+.Footer{
+padding-top: 80px;
+padding-right: 80px;
+padding-bottom: 40px;
+padding-left: 80px;
+border-radius: 12px;
+border: 2px solid var(--mainTextsColor);
+font-family: "Outfit" ,sans-serif;
+box-shadow: 4px 4px 0 var(--BoxShadowBlack);
+background-color:var(--divesBackground);
+}
+.FooterOrganizer{
+    display: flex;
+    justify-content: space-between;
+    align-items:center ;
+    padding-bottom: 40px;
+}
+.Logodiv{
+    max-width: 393px;
+    display: flex;
+    flex-direction: column;
+}
+.logo{
+    width: 182px;
+}
+.description{
+font-weight: 500;
+font-size: 16px;
+padding-top: 16px;
+line-height: 150%;
+color: var(--cardDesc);
+}
+.contactInfo{
+    color: var(--mainTextsColor);
+}
+.con{
+display: flex;
+gap: 8px;
+padding-top: 20px;
+}
+.container , .social{
+    width: 32px;
+height: 32px;
+border-radius: 4px;
+border: 2px solid var(--mainTextsColor);
+background-color: var(--accordionButtonBackground);
+display: flex;
+justify-content: center;
+align-items: center;
+}
+.lists{
+    display: flex;
+    justify-content: start;
+    gap: 20px;
+}
+.lists1{
+    display: flex;
+    justify-content: center;
+    align-items: start;
+}
+.h3{
+    padding-bottom: 20px ;
+            color: var(--mainTextsColor);
+}
+.ul{
+    list-style: none;
+}
+.li{
+    padding-bottom: 14px;
+    color: var(--textsColor);
+    max-width: 100px;
+}
+.line{
+    width: 100%;
+    height: 1px;
+    border: 1px solid var(--mainTextsColor);
+}
+.span{
+    font-family: "Outfit" ,sans-serif;
+font-weight: 500;
+font-size: 16px;
+line-height: 150%;
+color: var(--textsColor);
+border-right:1px solid var(--mainTextsColor) ;
+padding: 0 10px; 
+}
+.Noborder{
+    border: none;
+}
+.socialContainer{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 14px;
+}
+.social{
+    width: 48px;
+    height: 48px;
+}
+.termSec{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px 0;
+}
+.copyRight{
+    padding-top:20px ;
+    padding-bottom: 40px;
+    color: var(--copy);
+    text-align: center;
+}
+@media screen and (max-width : 992px) {
+    .FooterSec{
+        padding: 0 16px;
+        padding-top: 150px;
+    }
+    .Logodiv{
+        flex-direction: column;
+    }
+    .FooterOrganizer{
+        flex-direction: column;
+    }
+    .lists{
+        width: fit-content;
+        justify-content: start;
+        align-items: start;
+        flex-wrap: wrap;
+        padding-top: 40px;
+    }
+    .lists1{
+        flex-direction: column;
+    }
+    .termSec{
+        flex-direction: column;
+        gap: 20px;
+    }
+}

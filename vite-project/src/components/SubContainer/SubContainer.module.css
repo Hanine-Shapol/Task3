@@ -1,0 +1,58 @@
+.SubContainerCom{
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  gap: 19px;
+  padding: 60px 80px;
+  padding-bottom:100px ;
+  padding-top: 200px;
+  background-color: var(--backgroundColor);
+}
+.subTContainer{
+width: 300px;
+border-radius: 6px;
+padding: 8px 14px;
+background-color: var(--divesBackground);
+color:var(--textsColor) ;
+text-align: center;
+border: 2px solid black;
+font-family: "Raleway" , sans-serif;
+font-weight: 700;
+font-size: 48px;
+line-height: 130%;
+text-align: center;
+
+}
+
+.subTitle{
+font-family: "Outfit" ,sans-serif;
+font-weight: 500;
+font-size: 16px;
+line-height: 150%;
+text-align: center;
+}
+.SecTitle{
+  font-family: "Raleway" , sans-serif;
+font-weight: 700;
+font-size: 48px;
+line-height: 130%;
+text-align: center;
+}
+.SecDesc{
+  font-family: "Outfit" , sans-serif;
+font-weight: 500;
+font-size: 16px;
+line-height: 150%;
+color: var(--textsColor);
+text-align: center;
+}
+@media screen and (max-width :992px) {
+  .SubContainerCom{
+    padding: 0 16px;
+  }  
+  .subTContainer{
+      padding: 0 16px;
+        max-width: 260px;
+font-size: 14px;}
+}

@@ -1,0 +1,46 @@
+.card {
+gap: 24px;
+border-radius: 10px;
+border: 2px solid var(--mainTextsColor);
+padding: 34px 30px;
+  background: var(--heroContainerBackground);
+  transition: all 1s;
+}
+
+.open {
+  background: var(--divesBackground);
+}
+
+.header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.question {
+font-family: "Outfit" ,sans-serif;
+font-weight: 600;
+font-size: 18px;
+line-height: 150%;
+}
+
+.button {
+width: 32px;
+height: 32px;
+border-radius: 4px;
+border: 2px solid var(--mainTextsColor);
+padding: 6px;
+background-color: var(--accordionButtonBackground);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+
+.answer {
+  font-family: "Outfit" , sans-serif;
+font-weight: 500;
+font-size: 16px;
+line-height: 150%;
+  color: var(--textsColor);
+}

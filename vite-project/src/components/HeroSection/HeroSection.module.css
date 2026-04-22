@@ -1,0 +1,117 @@
+.HeroSec{
+    background-color: var(--accordionButtonBackground);
+    padding: 0 80px;
+    padding-top: 60px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 40px;
+}
+.HeroImg{
+    max-width: 400px;
+    width: 100%;
+    display: block;
+}
+
+.heroContent{
+        max-width: 615px;
+        width: 100%;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: start;
+    gap: 20px;
+}
+.welcomeSen{
+    width: 293px;
+    font-family: "Outfit" ,sans-serif;
+    font-weight: 500;
+    font-style: Medium;
+    font-size: 18px;
+    line-height: 150%;
+    color: var(--mainTextsColor);
+    border-bottom: 2px solid var(--mainTextsColor) ;
+
+}
+.mainTitle , .spanTitle{
+font-family: "Raleway" ,sans-serif;
+font-weight: 800;
+font-size: 40px;
+line-height: 130%;
+text-align: start;
+}
+.spanTitle{
+color: var( --mainColor );
+}
+.describtion{
+    color: var(--textsColor);
+    font-family: "Outfit" ,sans-serif;
+font-weight: 500;
+font-size: 16px;
+line-height: 150%;
+text-align: start;
+}
+.heroCards{
+font-family: "Outfit" ,sans-serif;
+max-width: 615px;
+width: 100%;
+gap: 10px;
+background-color: var(--heroContainerBackground);
+border-radius: 10px;
+border: 2px solid var(--mainTextsColor);
+box-shadow: 6px 6px 0 var(--progressBackground);
+padding: 20px 40px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+        color: var(--mainTextsColor);
+}
+.cardTitle{
+    font-weight: 800;
+    font-size: 34px;
+    line-height: 150%;
+}
+.cardDesc{
+font-weight: 500;
+font-size: 16px;
+line-height: 150%;
+}
+@media screen and (max-width:992px) {
+    .HeroSec{
+        flex-direction:column ;
+    }
+    .HeroImg{
+    width: calc(100% - 32px);
+    max-width: none;
+    }
+    .heroContent{
+    align-items: center;
+    }
+    .welcomeSen{
+        font-size: 16px;
+    }
+    .mainTitle , .spanTitle{
+font-size: 30px;
+text-align: center;
+}
+.describtion{
+    text-align: center;
+}
+.heroCards{
+    flex-direction: column;
+    max-width: none;
+}
+.cardTitle{
+    font-weight: 800;
+    font-size: 34px;
+    line-height: 150%;
+    text-align: center;
+}
+.cardDesc{
+font-weight: 500;
+text-align: center;
+font-size: 16px;
+line-height: 150%;
+    border-bottom: 2px solid var(--mainTextsColor);
+}
+}

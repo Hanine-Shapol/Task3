@@ -1,0 +1,47 @@
+.Card {
+    padding: 40px 24px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    height: 100%;
+    justify-content: center;
+    gap: 24px;
+    border-radius: 10px;
+    border: 2px solid var(--mainTextsColor);
+    background-color: var(--divesBackground);
+    box-sizing: border-box;
+    width: 100%; 
+    box-shadow: 4px 4px 0px var(--mainTextsColor);
+}
+
+.userlogo {
+    width: 66px;
+    height: 66px;
+    border-radius: 50%;
+    border: 1px solid var(--mainTextsColor);
+    padding: 8px;
+    object-fit: cover;
+}
+
+.username {
+    font-family: "Outfit", sans-serif;
+    font-weight: 600;
+    font-size: 20px;
+    color: var(--textsColor);
+    margin: 0;
+}
+
+.stars {
+    display: flex;
+    gap: 4px;
+    color: #ff8d71;
+}
+
+.commend {
+    text-align: center;
+    font-family: "Outfit", sans-serif;
+    font-size: 16px;
+    color: var(--textsColor);
+    line-height: 1.5;
+    margin: 0;
+}

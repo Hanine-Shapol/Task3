@@ -1,0 +1,153 @@
+.NavGroup {
+    padding: 0 50px;
+    padding-top: 16px;
+    width: 100%;
+    background-color: var(--backgroundColor);
+    box-sizing: border-box;
+}
+
+.background {
+    width: 100%;
+    display: block;
+    object-fit: cover;
+}
+
+.nav {
+    display: flex;
+    justify-content: space-between;
+    align-items: stretch; 
+    border: 2px solid var(--mainTextsColor);
+    border-radius: 8px;
+    background-color: var(--divesBackground);
+    box-sizing: border-box;
+    overflow: hidden;
+    height: 70px; 
+}
+
+.logoContainer {
+    display: flex;
+}
+
+.logo {
+    max-width: 160px;
+    display: block;
+}
+
+.ul {
+    list-style: none;
+    display: flex;
+    margin: 0;
+    padding: 0;
+    flex: 1; 
+    min-width: 0; 
+}
+
+.liWrapper {
+    flex: 1; 
+    display: flex;
+    min-width: 0;
+}
+
+.li {
+    width: 100%;
+    height: 100%;
+    padding: 0 15px;
+    transition: background-color 0.2s ease;
+    border-left: 1px solid var(--mainTextsColor);
+    text-decoration: none;
+    color: var(--mainTextsColor);
+    font-family: "Outfit" ,sans-serif;
+    font-weight: 500;
+    font-size: 18px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    white-space: nowrap; 
+    overflow: hidden;
+}
+
+.ul li:first-child .li {
+    border-left: none;
+}
+
+.ActiveLi {
+    background-color: var(--heroContainerBackground) !important;
+}
+
+.bars {
+    display: none;
+    font-size: 30px;
+    justify-content: center;
+    align-items: center;
+    width: 80px;
+    background-color: var(--heroContainerBackground);
+    border: none;
+    border-left: 2px solid var(--mainTextsColor);
+    cursor: pointer;
+    color: var(--mainTextsColor);
+}
+.ulMenu {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100vh;
+    background-color: var(--divesBackground);
+    z-index: 99999;
+    display: flex;
+    flex-direction: column;
+    transform: translateX(-100%);
+    transition: 0.5s transform ease-in-out;
+}
+
+.showLiMenu {
+    transform: translateX(0);
+}
+
+.closeBtnWrapper {
+    display: flex;
+    justify-content: flex-end;
+    border-bottom: 2px solid var(--mainTextsColor);
+}
+
+.ulMenu ul {
+    list-style: none;
+    width: 100%;
+    padding: 0;
+    margin: auto 0;
+}
+
+.ulMenu li {
+    border-bottom: 1px solid var(--mainTextsColor);
+}
+
+.ulMenu .li {
+    border-left: none;
+    padding: 25px 0;
+    font-size: 22px;
+    display: block;
+    text-align: center;
+    height: auto;
+}
+
+@media screen and (max-width: 992px) {
+    .NavGroup { 
+        padding: 0 15px; 
+    }
+    
+    .ul { 
+        display: none; 
+    }
+    
+    .bars { 
+        display: flex; 
+    }
+    
+    .nav { 
+        height: 60px; 
+    }
+
+    .logo {
+        max-width: 130px;
+    }
+}
